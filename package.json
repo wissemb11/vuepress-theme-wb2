@@ -1,6 +1,6 @@
 {
   "name": "vuepress-theme-wb2",
-  "version": "1.0.0.r01",
+  "version": "1.0.0-r01",
   "description": "A custom VuePress 2 theme featuring WBC components for a seamless documentation experience. It provides dynamic layouts, multi-language, and RTL/LTR support, all controlled via configuration.",
   "main": "index.js",
   "keywords": [
