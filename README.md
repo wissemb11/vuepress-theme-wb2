@@ -101,11 +101,11 @@ The easiest way to start a new project with this theme is to use the `wb-vuepres
 npx create-wb-vuepress2 my-docs-site
 ```
 
-> **For detailed documentation and a full configuration guide, please visit the official `wb-vuepress2` documentation site.**
+> **For detailed documentation and a full configuration guide, please visit the official `wb-press2` documentation site at [https://theme2.wbc-ui.com](https://theme2.wbc-ui.com).**
 
 ## 🤝 Contributing
 
-We welcome contributions! Please feel free to open issues or submit pull requests on our GitHub repository.
+We welcome contributions! Please feel free to open issues or submit pull requests on our [GitHub repository](https://github.com/wissemb11/vuepress-theme-wb2).
 
 ## 📄 License
 

@@ -1,12 +1,73 @@
-# vuepress-theme-wb2: A Custom VuePress Theme
+# `vuepress-theme-wb2`
 
-![npm version](https://img.shields.io/npm/v/vuepress-theme-wb2)
-![GitHub license](https://img.shields.io/github/license/username/repo-name)
+[![npm version](https://img.shields.io/npm/v/vuepress-theme-wb2)](https://www.npmjs.com/package/vuepress-theme-wb2)
+[![GitHub license](https://img.shields.io/github/license/wissemb11/vuepress-theme-wb2)](https://github.com/wissemb11/vuepress-theme-wb2)
 
+`vuepress-theme-wb2` is a custom VuePress 2 theme designed to seamlessly integrate the **WBC component library** into your documentation site. It provides dynamic layouts, multi-language support, and RTL/LTR switching, all configurable via your VuePress `config.js` file.
+
+This theme is the core technical component of the `wb-vuepress2` scaffolding tool, providing a powerful and brand-aligned foundation for your documentation.
+
+## ✨ Core Features
+
+* **WBC Component Integration:** Replaces standard VuePress UI elements (Navbar, Sidebar, etc.) with custom components from your `WBC` library.
+* **Dynamic Layouts:** All layout elements are configured via `config.js` or page-specific frontmatter, allowing for fine-grained control without touching the theme's code.
+* **Multi-Language & RTL Support:** Built-in functionality for `locales` and `rtl` settings.
+* **Extensible:** Built on the popular `vuepress-theme-reco`, inheriting its features and structure.
+
+## 📦 Installation
+
+To use this theme in your VuePress 2 project, you need to install it along with `vuepress-theme-reco`.
+
+```bash
+# Using npm
+npm install vuepress-theme-wb2 vuepress-theme-reco
+
+# Using yarn
+yarn add vuepress-theme-wb2 vuepress-theme-reco
+```
+
+## ⚙️ Configuration
+
+`vuepress-theme-wb2` extends the functionality of `vuepress-theme-reco` and is configured through your project's `.vuepress/config.js` file.
+
+### Basic `config.js`
+
+In your `config.js`, set the theme to `wb2`.
+
+```javascript
+import { defineUserConfig } from 'vuepress'
+
+export default defineUserConfig({
+  theme: 'wb2',
+  // ... other configs
+})
+```
+
+## 🚀 Get Started
+
+The easiest way to start a new project with this theme is to use the **`wb-press2` scaffolding tool**, which is the full product this theme is a part of.
+
+```bash
+npx create-wb-press2 my-docs-site
+```
+
+> **For detailed documentation and a full configuration guide, please visit the official `wb-press2` documentation site at [https://theme2.wbc-ui.com](https://theme2.wbc-ui.com).**
+
+## 🤝 Contributing
+
+We welcome contributions! Please feel free to open issues or submit pull requests on our [GitHub repository](https://github.com/wissemb11/vuepress-theme-wb2).
+
+## 📄 License
+
+This project is licensed under the MIT License.
+"""
+
+# --- Updated theme2.wbc-ui.com.md ---
+doc_site_md_content = """# `vuepress-theme-wb2` Documentation
 
 ### A custom VuePress 2 theme featuring WBC components for a seamless documentation experience.
 
-This project is a powerful and highly configurable VuePress 2 theme designed to integrate a custom component library (WBC) into your documentation. It provides a modern, consistent, and brand-aligned look and feel, with dynamic layouts and robust support for internationalization. This theme is the core technical component of the `wb-vuepress2` scaffolding tool, providing a powerful foundation for building beautiful documentation sites.
+This project is a powerful and highly configurable VuePress 2 theme designed to integrate a custom component library (WBC) into your documentation. It provides a modern, consistent, and brand-aligned look and feel, with dynamic layouts and robust support for internationalization. This theme is the core technical component of the `wb-press2` scaffolding tool, providing a powerful foundation for building beautiful documentation sites.
 
 ---
 
@@ -19,7 +80,7 @@ This project is a powerful and highly configurable VuePress 2 theme designed to 
 
 ## 📦 Installation
 
-To use this theme in your VuePress 2 project, you must install it along with `vuepress-theme-reco`, which serves as its base.
+To use this theme in your VuePress 2 project, you must install it along with `vuepress-theme-reco`, which serves as its base. You can find the package on npm at [https://www.npmjs.com/package/vuepress-theme-wb2](https://www.npmjs.com/package/vuepress-theme-wb2).
 
 ```bash
 # Using npm
@@ -50,71 +111,17 @@ export default defineUserConfig({
 
 The custom behavior of the theme is controlled via the `themeConfig` object. This is where you configure the WBC components and other unique layout options.
 
-```javascript
-// .vuepress/config.js
-import { defineUserConfig } from 'vuepress'
-
-export default defineUserConfig({
-  theme: 'wb2',
-  themeConfig: {
-    navbar: {
-      logo: '/images/logo.png',
-      links: [
-        { text: 'Guide', link: '/guide/' },
-        { text: 'Config', link: '/config/' },
-        {
-          text: 'GitHub',
-          link: '[https://github.com/wissemb11/vuepress-theme-wb2](https://github.com/wissemb11/vuepress-theme-wb2)'
-        }
-      ]
-    },
-    // The theme also inherits all configurations from vuepress-theme-reco
-    sidebar: 'auto',
-    // ... other reco-specific configs
-  }
-})
-```
-
-### Using Markdown Frontmatter
-
-You can override theme configurations on a per-page basis using Markdown frontmatter at the top of your `.md` files. This is useful for customizing the layout of a single page without affecting the entire site.
-
-```markdown
----
-home: true
-navbar: false
-# The above will hide the navbar for this specific page.
----
-# Welcome to my page
-This page has a custom layout.
-```
-
-## 💻 Dependencies
-
-To run `vuepress-theme-wb2`, your environment must meet the following requirements:
-
-* **Node.js**: `v14.0.0` or higher
-* **npm**: `v6.0.0` or higher
-* **VuePress**: `v1.9.7` or higher
-* **`vuepress-theme-reco`**: `v1.6.17` or higher
-* **`@vue/theme`**: `v2.0.0-beta.60` or higher
-
 ## 🚀 Get Started
 
-The easiest way to start a new project with this theme is to use the `wb-vuepress2` scaffolding tool. It sets up a new VuePress project with `vuepress-theme-wb2` pre-configured for you.
+The easiest way to start a new project with this theme is to use the `wb-press2` scaffolding tool. It sets up a new VuePress project with `vuepress-theme-wb2` pre-configured for you.
 
 ```bash
-npx create-wb-vuepress2 my-docs-site
+npx create-wb-press2 my-docs-site
 ```
-
-> **For detailed documentation and a full configuration guide, please visit the official `wb-vuepress2` documentation site.**
-
----
 
 ## 👨‍💻 About the Developer
 
 This theme was developed and is maintained by **Wissem Boughamoura**.
-
 * **Website:** [https://www.wi-bg.com](https://www.wi-bg.com)
 * **Email:** wissemb11@gmail.com
 
@@ -122,8 +129,37 @@ This theme was developed and is maintained by **Wissem Boughamoura**.
 
 * **GitHub Repository:** [https://github.com/wissemb11/vuepress-theme-wb2](https://github.com/wissemb11/vuepress-theme-wb2)
 * **npm Package:** [https://www.npmjs.com/package/vuepress-theme-wb2](https://www.npmjs.com/package/vuepress-theme-wb2)
-* **Bug Tracker:** [https://github.com/wissemb11/vuepress-theme-wb2/issues](https://github.com/wissemb11/vuepress-theme-wb2/issues)
+* **Official Documentation:** You are currently viewing this documentation site, which is a live example of the theme in action!
+"""
 
-## 📄 License
+# --- Updated LinkedIn Teaser Article.md ---
+linkedin_teaser_content = """# Extended LinkedIn Teaser Article
 
-This project is licensed under the MIT License.
+**Headline:** Building on giants: How I'm leveraging VuePress and open-source to create better documentation.
+
+**Body:**
+
+Hello, connections! I'm excited to share a project I've been working on that I believe will resonate with many of you who build and maintain documentation for your projects.
+
+I've always believed that great software deserves great documentation, but getting a consistent, beautiful, and feature-rich documentation site up and running can often be a chore. That's why I created **`vuepress-theme-wb2`**, a new custom theme for VuePress 2.
+
+This theme is designed to be the backbone of a modern documentation experience. It's built with the developer in mind, focusing on:
+
+* **Seamless Component Integration:** It's built to directly integrate with my WBC component library, ensuring a unified visual identity and user experience. No more clashing styles between your app and your docs.
+* **Dynamic & Flexible Layouts:** Configure the entire look and feel of your site from a single `config.js` file. Need to hide a navbar on a specific page? A simple frontmatter configuration handles it.
+* **Ready for a Global Audience:** The theme has built-in support for multiple languages and Right-to-Left (RTL) layouts, so your documentation can truly be worldwide from day one.
+* **Built on a Solid Foundation:** By extending the popular `vuepress-theme-reco`, it inherits a robust and battle-tested feature set, giving you both stability and advanced functionality.
+
+This project wouldn't be possible without the incredible work of the open-source community. A huge thank you to the creators and maintainers of **Vue.js**, **VuePress**, and **`vuepress-theme-reco`**. As the author, Wissem Boughamoura, I invite you to learn more about my work on my personal website at `https://www.wi-bg.com`.
+
+This theme is the foundation for an even larger project, **`wb-press2`**, a complete framework that will allow you to scaffold a full documentation site with just one command.
+
+If this sounds interesting, I invite you to take a look at the project on GitHub and npm. Your feedback and support are invaluable as I prepare for the full launch.
+
+🔗 **Explore the theme on GitHub:** [https://github.com/wissemb11/vuepress-theme-wb2](https://github.com/wissemb11/vuepress-theme-wb2)
+📦 **Find the package on npm:** [https://www.npmjs.com/package/vuepress-theme-wb2](https://www.npmjs.com/package/vuepress-theme-wb2)
+📚 **Read the official documentation:** [https://theme2.wbc-ui.com](https://theme2.wbc-ui.com)
+
+Stay tuned for more updates on the full `wb-press2` launch!
+
+#VuePress #WebDevelopment #OpenSource #JavaScript #Documentation #WBC #FrontEnd #DeveloperLife #npm
